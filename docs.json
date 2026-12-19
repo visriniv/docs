@@ -235,6 +235,7 @@
               {
                 "group": "Policies",
                 "pages": [
+                  "policies/terms-of-service",
                   "kdes/policies/privacy-policy"
                 ]
               }
@@ -448,6 +449,17 @@
     "socials": {
       "website": "https://www.btsscorp.com",
       "linkedin": "https://linkedin.com/company/btss-corp"
-    }
+    },
+    "links": [
+      {
+        "header": "Legal",
+        "items": [
+          {
+            "label": "Terms of Service",
+            "href": "https://docs.btsscorp.com/policies/terms-of-service"
+          }
+        ]
+      }
+    ]
   }
 }
